@@ -1,0 +1,52 @@
+/* ==========================================================================
+   ЭКОЛОГИЧЕСКИЙ ФОНД СФУ — Design Tokens & Typography
+   ========================================================================== */
+
+:root {
+  /* Palette (from Figma styles) */
+  --color-primary: #40af88;
+  --color-primary-hover: #359673;
+  --color-primary-soft: rgba(64, 175, 136, 0.12);
+  --color-secondary: #8cc589;
+  --color-link: #59ace0;
+  --color-link-hover: #3d92c7;
+  --color-dark: #353535;
+  --color-ink: #1e1e1e;
+  --color-black: #000000;
+  --color-muted: #767676;
+  --color-border: #353535;
+  --color-border-light: rgba(53, 53, 53, 0.18);
+  --color-surface: #ffffff;
+  --color-surface-alt: #f5f9f7;
+  --color-placeholder: #c4c4c4;
+
+  /* Glassmorphism */
+  --glass-bg: linear-gradient(174deg, rgba(21, 21, 21, 0.34) 0%, rgba(21, 21, 21, 0.08) 100%);
+  --glass-header-bg: linear-gradient(178deg, rgba(21, 21, 21, 0.36) 0%, rgba(21, 21, 21, 0.06) 100%);
+  --glass-header-scrolled: rgba(255, 255, 255, 0.92);
+  --glass-footer-bg: linear-gradient(180deg, rgba(64, 175, 136, 0.14) 0%, rgba(64, 175, 136, 0.04) 100%);
+
+  /* Typography */
+  --font-main: 'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-accent: 'Roboto', 'Noto Sans', sans-serif;
+
+  /* Layout */
+  --container-max: 1160px;
+  --container-pad: clamp(20px, 5vw, 120px);
+  --header-h: 90px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --chamfer: 30px;
+
+  /* Motion */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-smooth: cubic-bezier(0.25, 0.8, 0.25, 1);
+  --dur-fast: 220ms;
+  --dur-med: 480ms;
+  --dur-slow: 820ms;
+
+  /* Elevation */
+  --shadow-soft: 0 12px 32px rgba(21, 38, 32, 0.08);
+  --shadow-hover: 0 20px 44px rgba(21, 38, 32, 0.14);
+  --shadow-green: 0 12px 28px rgba(64, 175, 136, 0.26);
+}

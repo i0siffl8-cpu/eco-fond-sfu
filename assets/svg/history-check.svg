@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="35.779" height="35.9001" viewBox="0 0 35.779 35.9001" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="&#208;&#147;&#208;&#176;&#208;&#187;&#208;&#190;&#209;&#135;&#208;&#186;&#208;&#176;">
+<mask id="stroke0_0_84" fill="white">
+<path d="M35.779 17.9501C35.779 27.8636 27.7696 35.9001 17.8895 35.9001C8.00941 35.9001 0 27.8636 0 17.9501C0 8.03651 8.00941 0 17.8895 0C27.7696 0 35.779 8.03651 35.779 17.9501Z"/>
+</mask>
+<ellipse id="Ellipse 17" cx="17.8895" cy="17.9501" rx="17.8895" ry="17.9501" stroke-width="2" stroke="#353535" mask="url(#stroke0_0_84)"/>
+<mask id="stroke1_0_84" fill="white">
+<path d="M16.114 27.412L30.2142 13.5959L26.9646 10.2569L15.5255 21.4655L9.10842 15.1127L5.84165 18.4349L15.5199 28.0162L16.114 27.412Z" fill-rule="evenodd" clip-rule="evenodd"/>
+</mask>
+<path id="Union" d="M30.2142 13.5959L16.114 27.412L15.5199 28.0162L5.84165 18.4349L9.10842 15.1127L15.5255 21.4655L26.9646 10.2569L30.2142 13.5959Z" stroke-width="2" stroke="#353535" mask="url(#stroke1_0_84)"/>
+</g>
+</svg>

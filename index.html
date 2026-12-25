@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Экологический фонд СФУ — Чистое будущее Сибири и Арктики</title>
+  <meta name="description" content="Экологический фонд Сибирского федерального университета создан для поддержки проектов, направленных на решение проблем в сфере экологии Красноярского края и Арктической зоны РФ." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,400;0,600;0,700;1,400&family=Roboto:ital,wght@1,300&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body id="top">
+
+  <!-- ======================= HEADER / MENU ======================= -->
+  <header class="site-header" id="site-header">
+    <div class="site-header__inner container">
+      <a href="#top" class="site-header__logo" aria-label="Экологический фонд СФУ — на главную">
+        <img src="assets/svg/logo-white.svg" alt="Экологический фонд СФУ" class="logo-img logo-img--white" width="225" height="74" />
+        <img src="assets/svg/logo-color.svg" alt="Экологический фонд СФУ" class="logo-img logo-img--color" width="225" height="74" />
+      </a>
+
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a href="#projects" class="site-nav__link">проекты</a>
+        <a href="#news" class="site-nav__link">новости</a>
+        <a href="#about" class="site-nav__link">о фонде</a>
+        <a href="#contact" class="site-nav__link">контакты</a>
+      </nav>
+
+      <a href="#contact" class="btn-header-cta">
+        <span>написать нам</span>
+        <img src="assets/svg/arrow-mail.svg" alt="" class="btn-header-cta__icon" width="13" height="9" />
+      </a>
+
+      <button class="burger-btn" id="burger-btn" type="button" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile drawer -->
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+      <nav class="mobile-menu__nav">
+        <a href="#projects" class="mobile-menu__link">проекты</a>
+        <a href="#news" class="mobile-menu__link">новости</a>
+        <a href="#about" class="mobile-menu__link">о фонде</a>
+        <a href="#contact" class="mobile-menu__link">контакты</a>
+        <a href="#contact" class="mobile-menu__cta">написать нам</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Fixed Right Vertical Progress Rail (01 — 09) -->
+  <aside class="page-rail" id="page-rail" aria-label="Прогресс прокрутки страницы">
+    <span class="page-rail__num" id="rail-current">01</span>
+    <div class="page-rail__track">
+      <div class="page-rail__thumb" id="rail-thumb"></div>
+    </div>
+    <span class="page-rail__num">09</span>
+  </aside>
+
+  <main>
+
+    <!-- ======================= 01. HERO / ОБЛОЖКА ======================= -->
+    <section class="hero" id="hero" data-section="01">
+      <div class="hero__bg" data-parallax="0.22">
+        <img src="assets/images/hero-bg.png" alt="Природа Красноярского края — река и сибирский лес" class="hero__img" />
+      </div>
+      <div class="hero__scrim"></div>
+
+      <div class="container hero__content">
+        <div class="glass-card hero__card" data-reveal="up">
+          <h1 class="hero__title">
+            Чистое будущее совместными усилиями ученых, промышленников и активистов.
+          </h1>
+          <p class="hero__subtitle">
+            Усилиями всех, кто заинтересован в развитии России.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= 02. ДЛЯ ЧЕГО СУЩЕСТВУЕТ ФОНД ======================= -->
+    <section class="purpose section" id="purpose" data-section="02">
+      <div class="container">
+        <div class="purpose__top">
+          <div class="purpose__text">
+            <h2 class="section-subtitle-italic" data-reveal="up">Для чего существует фонд?</h2>
+            <p class="purpose__lead" data-reveal="up" style="--delay: 80ms">
+              Фонд создан для поддержки проектов в сфере экологии Красноярского края и Арктической зоны РФ.
+            </p>
+            <h3 class="purpose__goals-heading" data-reveal="up" style="--delay: 140ms">
+              Основные цели деятельности:
+            </h3>
+
+            <ul class="goals-list">
+              <li class="goals-list__item" data-reveal="left" style="--delay: 180ms">
+                <span class="goals-list__leaf">
+                  <img src="assets/svg/leaf.svg" alt="" width="18" height="30" />
+                </span>
+                <span>содействие мероприятиям, связанным с охраной окружающей среды и рациональным природопользованием</span>
+              </li>
+              <li class="goals-list__item" data-reveal="left" style="--delay: 260ms">
+                <span class="goals-list__leaf">
+                  <img src="assets/svg/leaf.svg" alt="" width="18" height="30" />
+                </span>
+                <span>поддержка проектов в сфере образования, науки и просвещения</span>
+              </li>
+              <li class="goals-list__item" data-reveal="left" style="--delay: 340ms">
+                <span class="goals-list__leaf">
+                  <img src="assets/svg/leaf.svg" alt="" width="18" height="30" />
+                </span>
+                <span>пропаганда деятельности по ликвидации и предотвращению экологических проблем локального и глобального масштаба</span>
+              </li>
+              <li class="goals-list__item" data-reveal="left" style="--delay: 420ms">
+                <span class="goals-list__leaf">
+                  <img src="assets/svg/leaf.svg" alt="" width="18" height="30" />
+                </span>
+                <span>формирование экологического мировоззрения</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Composite Eco Planet Illustration from Figma -->
+          <div class="eco-scene" data-reveal="scale" style="--delay: 160ms">
+            <div class="eco-scene__stage">
+              <img src="assets/svg/planet.svg" alt="Экологическая планета с термометром" class="eco-el eco-el--planet" />
+              <img src="assets/svg/plug.svg" alt="" class="eco-el eco-el--plug" />
+              <img src="assets/svg/car.svg" alt="" class="eco-el eco-el--car" />
+              <img src="assets/svg/trees.svg" alt="" class="eco-el eco-el--trees" />
+              <img src="assets/svg/windmill.svg" alt="" class="eco-el eco-el--windmill" />
+
+              <a href="#projects" class="eco-el eco-el--projects-arrow" aria-label="Перейти к проектам">
+                <img src="assets/svg/arrow-projects.svg" alt="" class="eco-arrow-svg" />
+                <span class="eco-arrow-text">п<br>р<br>о<br>е<br>к<br>т<br>ы</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3 Quick Navigation Feature Rows -->
+        <div class="purpose-links">
+          <a href="#about" class="purpose-link-row" data-reveal="up" style="--delay: 80ms">
+            <div class="purpose-icon purpose-icon--history" aria-hidden="true">
+              <img src="assets/svg/history-bulb.svg" alt="" class="p-hist-bulb" />
+              <img src="assets/svg/history-clock.svg" alt="" class="p-hist-clock" />
+              <img src="assets/svg/history-check.svg" alt="" class="p-hist-check" />
+            </div>
+            <span class="purpose-link-row__title">История создания</span>
+          </a>
+
+          <a href="#sfu" class="purpose-link-row" data-reveal="up" style="--delay: 160ms">
+            <div class="purpose-icon purpose-icon--sfu" aria-hidden="true">
+              <div class="sfu-svg-stack">
+                <img src="assets/svg/sfu-icon-1.svg" alt="" class="sfu-part sfu-part--1" />
+                <img src="assets/svg/sfu-icon-2.svg" alt="" class="sfu-part sfu-part--2" />
+                <img src="assets/svg/sfu-icon-3.svg" alt="" class="sfu-part sfu-part--3" />
+                <img src="assets/svg/sfu-icon-4.svg" alt="" class="sfu-part sfu-part--4" />
+                <img src="assets/svg/sfu-icon-5.svg" alt="" class="sfu-part sfu-part--5" />
+                <img src="assets/svg/sfu-icon-6.svg" alt="" class="sfu-part sfu-part--6" />
+                <img src="assets/svg/sfu-icon-7.svg" alt="" class="sfu-part sfu-part--7" />
+                <img src="assets/svg/sfu-icon-8.svg" alt="" class="sfu-part sfu-part--8" />
+                <img src="assets/svg/sfu-icon-9.svg" alt="" class="sfu-part sfu-part--9" />
+                <img src="assets/svg/sfu-icon-0.svg" alt="" class="sfu-part sfu-part--0" />
+                <span class="sfu-step sfu-step--1"></span>
+                <span class="sfu-step sfu-step--2"></span>
+                <span class="sfu-step sfu-step--3"></span>
+              </div>
+            </div>
+            <span class="purpose-link-row__title">Сибирский федеральный<br>университет</span>
+          </a>
+
+          <a href="#leadership" class="purpose-link-row" data-reveal="up" style="--delay: 240ms">
+            <div class="purpose-icon purpose-icon--mgmt" aria-hidden="true">
+              <img src="assets/svg/mgmt-bg.svg" alt="" class="mgmt-bg" />
+              <img src="assets/svg/mgmt-left.svg" alt="" class="mgmt-left" />
+              <img src="assets/svg/mgmt-right.svg" alt="" class="mgmt-right" />
+            </div>
+            <span class="purpose-link-row__title">Руководство фонда</span>
+          </a>
+
+          <div class="purpose-hand" data-reveal="scale" style="--delay: 260ms" aria-hidden="true">
+            <img src="assets/svg/hand-plant.svg" alt="" width="161" height="179" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= 03. НАШИ ПРОЕКТЫ ======================= -->
+    <section class="projects section" id="projects" data-section="03">
+      <div class="container">
+        <h2 class="section-title-xl" data-reveal="up">Наши проекты</h2>
+        <p class="projects__lead" data-reveal="up" style="--delay: 80ms">
+          Улучшаем экологическую и социальную обстановку в Сибири и Арктической зоне РФ.
+        </p>
+
+        <!-- Group 1: Buttons Left, Showcase Right -->
+        <div class="project-showcase" data-project-group="group1">
+          <div class="project-tabs" role="tablist" aria-label="Проекты — группа 1" data-reveal="left">
+            <button class="project-tab is-active" role="tab" aria-selected="true" data-project-idx="0">Белый Мишка</button>
+            <button class="project-tab" role="tab" aria-selected="false" data-project-idx="1">Эко Двор</button>
+            <button class="project-tab" role="tab" aria-selected="false" data-project-idx="2">Эко Двор 2.0</button>
+            <button class="project-tab" role="tab" aria-selected="false" data-project-idx="3">Чистые Столбы</button>
+            <button class="project-tab" role="tab" aria-selected="false" data-project-idx="4">Заповедный десант</button>
+          </div>
+
+          <article class="project-detail" data-reveal="right" aria-live="polite">
+            <div class="project-detail__hero-wrap chamfer-wrap">
+              <img src="assets/images/proj-bear-1.png" alt="Просветительский центр Белый Мишка" class="project-detail__hero-img" data-slot="mainImage" />
+            </div>
+
+            <div class="project-detail__head project-detail__head--right">
+              <h3 class="project-detail__title" data-slot="title">Просветительский центр Белый Мишка</h3>
+              <div class="project-detail__location">
+                <span data-slot="location">г. Норильск</span>
+                <img src="assets/svg/pin-1.svg" alt="" class="pin-icon" width="20" height="30" />
+              </div>
+            </div>
+
+            <div class="project-detail__body" data-slot="paragraphs">
+              <p>С октября 2018 года на базе Молодежного центра г. Норильска функционирует Просветительский центр «Белый мишка» для детей младшего и среднего школьного возраста. Занятия ведутся бесплатно. Разработано обучающее приложение виртуальной реальности про «Белого Мишку». Издана «Книжка про белого мишку» с элементами дополненной реальности для детей младшего школьного возраста.</p>
+              <p>Ведется работа над созданием книги арт-проектов для занятий родителям с детьми дома. Скоро Просветительский центр «Белый мишка» откроется и в Мурманской области.</p>
+            </div>
+
+            <a href="https://spasimishku.ru" target="_blank" rel="noopener noreferrer" class="project-detail__link" data-slot="link">spasimishku.ru</a>
+
+            <div class="project-detail__gallery">
+              <div class="gallery-thumb">
+                <img src="assets/images/proj-bear-2.png" alt="Фотография проекта" data-slot="subImage0" />
+              </div>
+              <div class="gallery-thumb">
+                <img src="assets/images/proj-bear-3.png" alt="Фотография проекта" data-slot="subImage1" />
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Group 2: Showcase Left, Buttons Right -->
+        <div class="project-showcase project-showcase--reversed" data-project-group="group2">
+          <article class="project-detail" data-reveal="left" aria-live="polite">
+            <div class="project-detail__hero-wrap chamfer-wrap">
+              <img src="assets/images/proj-sturgeon-1.png" alt="Сибирский осетр" class="project-detail__hero-img" data-slot="mainImage" />
+            </div>
+
+            <div class="project-detail__head">
+              <h3 class="project-detail__title" data-slot="title">Сибирский осетр</h3>
+              <div class="project-detail__location">
+                <span data-slot="location">река Енисей</span>
+                <img src="assets/svg/pin-2.svg" alt="" class="pin-icon" width="20" height="30" />
+              </div>
+            </div>
+
+            <div class="project-detail__body" data-slot="paragraphs">
+              <p>Экофонд СФУ приобрел и передал на Кафедру водных и наземных экосистем Института фундаментальной биологии и биотехнологии оборудование для мечения рыб, производимое одним из лидеров в данной области – фирмой Northwest Marine Technology (США). В конце сентября сотрудники кафедры под руководством директора Экофонда профессора, д.б.н. Гладышева М.И. провели тестовое мечение партии молоди осетровых, выпускаемой в реку Енисей.</p>
+              <p>Мечение осетровых стало первым шагом для оценки эффективности их искусственного воспроизводства в бассейне реки Енисей. На май 2020 запланирован выпуск мальков в бассейн реки Енисей.</p>
+            </div>
+
+            <a href="https://newslab.ru" target="_blank" rel="noopener noreferrer" class="project-detail__link" data-slot="link">Newslab.ru</a>
+
+            <div class="project-detail__gallery">
+              <div class="gallery-thumb">
+                <img src="assets/images/proj-sturgeon-2.png" alt="Фотография проекта" data-slot="subImage0" />
+              </div>
+              <div class="gallery-thumb">
+                <img src="assets/images/proj-sturgeon-3.png" alt="Фотография проекта" data-slot="subImage1" />
+              </div>
+            </div>
+          </article>
+
+          <div class="project-tabs" role="tablist" aria-label="Проекты — группа 2" data-reveal="right">
+            <button class="project-tab is-active" role="tab" aria-selected="true" data-project-idx="0">Сибирский осетр</button>
+            <button class="project-tab" role="tab" aria-selected="false" data-project-idx="1">Озеро Байкал</button>
+            <button class="project-tab" role="tab" aria-selected="false" data-project-idx="2">Красные камни</button>
+            <button class="project-tab" role="tab" aria-selected="false" data-project-idx="3">Пластик в дело</button>
+            <button class="project-tab" role="tab" aria-selected="false" data-project-idx="4">Боганидский голец</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= ПЕРЕХОД 1 ======================= -->
+    <section class="transition-banner" id="transition-1" data-section="04">
+      <div class="transition-banner__bg" data-parallax="0.18">
+        <img src="assets/images/transition-1.png" alt="Пейзаж Красноярского края" />
+      </div>
+      <div class="container transition-banner__inner">
+        <div class="glass-card transition-banner__card" data-reveal="up">
+          <h2 class="transition-banner__title">
+            Экология — одна из самых актуальных тем для Красноярского края.
+          </h2>
+          <p class="transition-banner__subtitle">
+            Мы будем рады содействовать полезным экологическим проектам.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= 05. НОВОСТИ ======================= -->
+    <section class="news section" id="news" data-section="05">
+      <div class="container">
+        <div class="news__header">
+          <h2 class="section-title-xl" data-reveal="up">Новости</h2>
+          <div class="news-icon-art" data-reveal="scale" aria-hidden="true">
+            <img src="assets/svg/news-paper.svg" alt="" class="news-art__paper" />
+            <span class="news-art__green-tall"></span>
+            <span class="news-art__green-sq"></span>
+            <span class="news-art__bar news-art__bar--dark1"></span>
+            <span class="news-art__bar news-art__bar--dark2"></span>
+            <span class="news-art__bar news-art__bar--g1"></span>
+            <span class="news-art__bar news-art__bar--g2"></span>
+            <span class="news-art__bar news-art__bar--g3"></span>
+            <span class="news-art__bar news-art__bar--g4"></span>
+            <span class="news-art__bar news-art__bar--g5"></span>
+            <span class="news-art__bar news-art__bar--g6"></span>
+            <span class="news-art__bar news-art__bar--g7"></span>
+            <img src="assets/svg/news-spark-1.svg" alt="" class="news-art__spark1" />
+            <img src="assets/svg/news-spark-2.svg" alt="" class="news-art__spark2" />
+          </div>
+        </div>
+
+        <p class="news__sub" data-reveal="up" style="--delay: 80ms">О фонде и экологии</p>
+
+        <div class="news-list" id="news-list">
+          <article class="news-card" data-reveal="up" style="--delay: 100ms">
+            <div class="news-card__media">
+              <div class="news-card__placeholder" aria-hidden="true">
+                <span class="news-card__tag">День Енисея</span>
+              </div>
+            </div>
+            <div class="news-card__content">
+              <time class="news-card__date">Сентябрь, 2020</time>
+              <h3 class="news-card__title">В Красноярске прошел традиционный праздник «День Енисея»</h3>
+              <p class="news-card__text">
+                Сразу два экологических субботника — День Енисея и битва «Зелёнка» — состоялись в минувший выходной в Красноярске. Школьники, студенты и активисты экологических движений очистили территорию островов Отдыха и Татышев...
+              </p>
+            </div>
+          </article>
+
+          <img src="assets/svg/news-divider.svg" alt="" class="news-divider" />
+
+          <article class="news-card" data-reveal="up" style="--delay: 160ms">
+            <div class="news-card__media">
+              <div class="news-card__placeholder" aria-hidden="true">
+                <span class="news-card__tag">Арктика</span>
+              </div>
+            </div>
+            <div class="news-card__content">
+              <time class="news-card__date">Август, 2020</time>
+              <h3 class="news-card__title">В Дудинке появится современное общественное пространство</h3>
+              <p class="news-card__text">
+                В рамках социального проекта «Гражданский университет «Красноярская Арктика», ставшего одним из победителей конкурса Фонда президентских грантов, в столице Таймыра начались работы по обустройству общественного пространства...
+              </p>
+            </div>
+          </article>
+
+          <img src="assets/svg/news-divider.svg" alt="" class="news-divider" />
+
+          <article class="news-card" data-reveal="up" style="--delay: 220ms">
+            <div class="news-card__media">
+              <div class="news-card__placeholder" aria-hidden="true">
+                <span class="news-card__tag">Эколайф</span>
+              </div>
+            </div>
+            <div class="news-card__content">
+              <time class="news-card__date">Июль, 2020</time>
+              <h3 class="news-card__title">В Красноярске прошел фестиваль «Эколайф»</h3>
+              <p class="news-card__text">
+                Неравнодушные горожане с интересом участвовали в мастер-классах, лекциях и интерактивах, которые приготовили для них организаторы фестиваля и «Красноярская рециклинговая компания», выступившая партнером...
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <div class="news__actions" data-reveal="up">
+          <button type="button" class="btn-dark" id="toggle-news-btn">Все новости</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= ЛОГОТИП-РАЗДЕЛИТЕЛЬ ======================= -->
+    <section class="brand-divider" aria-label="Экологический фонд Сибирского федерального университета">
+      <div class="container brand-divider__inner" data-reveal="scale">
+        <img src="assets/svg/logo-color.svg" alt="Экологический фонд Сибирского федерального университета" class="brand-divider__logo" width="730" height="241" />
+      </div>
+    </section>
+
+    <!-- ======================= 06. О ФОНДЕ ======================= -->
+    <section class="about section" id="about" data-section="06">
+      <div class="container">
+        <h2 class="section-title-xl" data-reveal="up">О фонде</h2>
+
+        <h3 class="section-subtitle-italic" data-reveal="up" style="--delay: 60ms">История создания</h3>
+
+        <p class="prose-block" data-reveal="up" style="--delay: 120ms">
+          20 апреля 2017 года в рамках XIV Красноярского экономического форума была подписана <strong>«Экологическая хартия Красноярского края»</strong>. Документ призван обеспечить большую социальную ответственность и инициативы флагманов экономики региона, которые из-за экологических особенностей являются существенными источниками загрязнения окружающей среды.
+        </p>
+
+        <figure class="wide-banner chamfer-wrap" data-reveal="scale">
+          <img src="assets/images/about-banner.png" alt="Подписание Экологической хартии на КЭФ 2017" width="1156" height="400" />
+        </figure>
+
+        <p class="prose-block" data-reveal="up">
+          В декабре того же года был создан Экологический фонд на базе Сибирского федерального университета. Фонд призван поддерживать проекты, направленные на выработку решений в сфере экологии Красноярского края и Арктической зоны России.
+        </p>
+
+        <!-- Quote: Александр Усс -->
+        <blockquote class="quote-block" data-reveal="up">
+          <img src="assets/svg/quote-mark.svg" alt="" class="quote-block__mark quote-block__mark--open" width="54" height="42" />
+          <div class="quote-block__text">
+            <p>Как президент СФУ я очень удовлетворен тем, что экологическую хартию разработал наш университет. Этот документ был предварительно обсужден с участием вице-премьера федерального правительства, в прошлом — губернатора края Александра Геннадиевича Хлопонина.</p>
+            <p>Сегодня по атмосфере на молодежной площадке форума было видно, что крупные промышленные предприятия, которые всегда находятся в фокусе внимания, настроены серьезно. Уверен, ближайшие два года станут для Красноярского края временем заметных позитивных сдвигов в экологическом плане.</p>
+          </div>
+          <div class="quote-block__footer">
+            <div class="quote-author">
+              <img src="assets/images/uss-avatar.png" alt="Александр Усс" class="quote-author__avatar" width="100" height="100" />
+              <div>
+                <cite class="quote-author__name">Александр Усс</cite>
+                <p class="quote-author__role">президент СФУ, Губернатор Красноярского края</p>
+              </div>
+            </div>
+            <img src="assets/svg/quote-mark.svg" alt="" class="quote-block__mark quote-block__mark--close" width="54" height="42" />
+          </div>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ======================= 07. СФУ ======================= -->
+    <section class="sfu section" id="sfu" data-section="07">
+      <div class="container">
+        <h2 class="section-subtitle-italic" data-reveal="up">Сибирский федеральный университет</h2>
+        <p class="sfu__founder" data-reveal="up" style="--delay: 60ms">Учредитель экологического фонда</p>
+
+        <figure class="wide-banner chamfer-wrap" data-reveal="scale">
+          <img src="assets/images/sfu-banner.png" alt="Кампус Сибирского федерального университета" width="1156" height="400" />
+        </figure>
+
+        <div class="prose-block" data-reveal="up">
+          <p>Междисциплинарное учебное заведение, располагающееся в сердце Сибири и России. Он был создан в 2006 году в Красноярске для подготовки высококвалифицированных специалистов, способных работать в любом регионе нашей страны, в том числе и в жёстких условиях севера.</p>
+          <p>В состав университета вошли пять красноярских вузов. СФУ является самым крупным, передовым, современным, оснащенным университетом восточной части России.</p>
+        </div>
+
+        <!-- 6 Animated Stats -->
+        <div class="stats-grid" id="sfu-stats">
+          <div class="stat-item" data-reveal="up" style="--delay: 40ms">
+            <span class="stat-item__num" data-count="20">20</span>
+            <img src="assets/svg/stat-line.svg" alt="" class="stat-item__line" width="64" height="2" />
+            <span class="stat-item__label">институтов</span>
+          </div>
+          <div class="stat-item" data-reveal="up" style="--delay: 80ms">
+            <span class="stat-item__num" data-count="2090">2090</span>
+            <img src="assets/svg/stat-line.svg" alt="" class="stat-item__line" width="64" height="2" />
+            <span class="stat-item__label">преподавателей</span>
+          </div>
+          <div class="stat-item" data-reveal="up" style="--delay: 120ms">
+            <span class="stat-item__num" data-count="420">420</span>
+            <img src="assets/svg/stat-line.svg" alt="" class="stat-item__line" width="64" height="2" />
+            <span class="stat-item__label">профессоров и докторов наук</span>
+          </div>
+          <div class="stat-item" data-reveal="up" style="--delay: 160ms">
+            <span class="stat-item__num" data-count="7860">7860</span>
+            <img src="assets/svg/stat-line.svg" alt="" class="stat-item__line" width="64" height="2" />
+            <span class="stat-item__label">сотрудников</span>
+          </div>
+          <div class="stat-item" data-reveal="up" style="--delay: 200ms">
+            <span class="stat-item__num" data-count="794">794</span>
+            <img src="assets/svg/stat-line.svg" alt="" class="stat-item__line" width="64" height="2" />
+            <span class="stat-item__label">аспиранта</span>
+          </div>
+          <div class="stat-item" data-reveal="up" style="--delay: 240ms">
+            <span class="stat-item__num" data-count="31000" data-format="space">31 000</span>
+            <img src="assets/svg/stat-line.svg" alt="" class="stat-item__line" width="64" height="2" />
+            <span class="stat-item__label">студентов</span>
+          </div>
+        </div>
+
+        <div class="sfu-mission" data-reveal="up">
+          <h3 class="section-subtitle-italic section-subtitle-italic--dark">Миссия университета</h3>
+          <div class="prose-block prose-block--wide">
+            <p>Создание передовой образовательной, научно-исследовательской и инновационной инфраструктуры, продвижение новых знаний и технологий для решения задач социально-экономического развития Сибирского федерального округа.</p>
+            <p>Формирование кадрового потенциала — конкурентоспособных специалистов по приоритетным направлениям развития Сибири и РФ, соответствующих современным интеллектуальным требованиям и отвечающих мировым стандартам.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= 08. РУКОВОДСТВО, ПРАВЛЕНИЕ И СОВЕТ ======================= -->
+    <section class="leadership section" id="leadership" data-section="08">
+      <div class="container">
+        <!-- Директор -->
+        <h2 class="section-subtitle-italic" data-reveal="up">Руководство фонда</h2>
+
+        <div class="director-grid">
+          <div class="director-info" data-reveal="left">
+            <h3 class="director-info__name">Михаил Иванович Гладышев</h3>
+            <p class="director-info__role">Директор Экологического фонда</p>
+            <div class="director-info__bio">
+              <p>Доктор биологических наук, профессор, член-корреспондент РАН, заместитель директора и заведующий лабораторией экспериментальной гидроэкологии Института биофизики СО РАН, заведующий кафедрой водных и наземных экосистем и главный редактор научного журнала Сибирского федерального университета. Лауреат премии «Scopus Award Russia» (2012).</p>
+              <p>Автор и соавтор более 150 научных работ, в том числе 2 монографий.</p>
+            </div>
+          </div>
+
+          <div class="director-visual" data-reveal="right">
+            <div class="director-visual__bg">
+              <img src="assets/images/director-bg.png" alt="Корпус СФУ" width="520" height="288" />
+            </div>
+            <div class="director-visual__portrait">
+              <img src="assets/images/director-portrait.png" alt="Михаил Иванович Гладышев" width="269" height="388" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Правление -->
+        <div class="governance-block" id="board">
+          <h3 class="section-subtitle-italic section-subtitle-italic--dark" data-reveal="up">Члены Правления</h3>
+
+          <div class="board-grid">
+            <article class="board-card" data-reveal="up" style="--delay: 60ms">
+              <div class="board-card__visual">
+                <div class="board-card__plate" aria-hidden="true"></div>
+                <div class="board-card__photo" aria-label="Коптев-Дворников Владимир Евгеньевич">
+                  <span class="board-card__initials">КД</span>
+                </div>
+              </div>
+              <div class="board-card__body">
+                <h4 class="board-card__name">Коптев-Дворников<br>Владимир Евгеньевич</h4>
+                <p class="board-card__desc">Сопредседатель и член Координационного комитета Экологической палаты России</p>
+              </div>
+            </article>
+
+            <article class="board-card" data-reveal="up" style="--delay: 140ms">
+              <div class="board-card__visual">
+                <div class="board-card__plate" aria-hidden="true"></div>
+                <div class="board-card__photo" aria-label="Зунтов Игорь Олегович">
+                  <span class="board-card__initials">ЗИ</span>
+                </div>
+              </div>
+              <div class="board-card__body">
+                <h4 class="board-card__name">Зунтов<br>Игорь Олегович</h4>
+                <p class="board-card__desc">Президент МРОО «Национальный экологический порядок»</p>
+              </div>
+            </article>
+
+            <article class="board-card" data-reveal="up" style="--delay: 200ms">
+              <div class="board-card__visual">
+                <div class="board-card__plate" aria-hidden="true"></div>
+                <div class="board-card__photo" aria-label="Доронин Николай Сергеевич">
+                  <span class="board-card__initials">ДН</span>
+                </div>
+              </div>
+              <div class="board-card__body">
+                <h4 class="board-card__name">Доронин<br>Николай Сергеевич</h4>
+              </div>
+            </article>
+
+            <article class="board-card" data-reveal="up" style="--delay: 260ms">
+              <div class="board-card__visual">
+                <div class="board-card__plate" aria-hidden="true"></div>
+                <div class="board-card__photo" aria-label="Лалетин Роман Вячеславич">
+                  <span class="board-card__initials">ЛР</span>
+                </div>
+              </div>
+              <div class="board-card__body">
+                <h4 class="board-card__name">Лалетин<br>Роман Вячеславич</h4>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Попечительский совет -->
+        <div class="governance-block" id="council">
+          <h3 class="section-subtitle-italic section-subtitle-italic--dark" data-reveal="up">Члены Попечительского совета</h3>
+
+          <div class="council-grid">
+            <article class="council-card" data-reveal="up" style="--delay: 60ms">
+              <div class="council-card__visual">
+                <div class="council-card__plate" aria-hidden="true"></div>
+                <div class="council-card__avatar" aria-label="Дгебуадзе Юрий Юлианович">
+                  <span>ДЮ</span>
+                </div>
+              </div>
+              <div class="council-card__body">
+                <h4 class="council-card__name">Дгебуадзе<br>Юрий Юлианович</h4>
+                <p class="council-card__desc">доктор биологических наук, профессор, академик РАН, заведующий кафедрой экологии и гидробиологии биологического факультета МГУ им. М. В. Ломоносова</p>
+              </div>
+            </article>
+
+            <article class="council-card" data-reveal="up" style="--delay: 140ms">
+              <div class="council-card__visual">
+                <div class="council-card__plate" aria-hidden="true"></div>
+                <div class="council-card__avatar" aria-label="Член Попечительского совета СФУ">
+                  <span>ДЮ</span>
+                </div>
+              </div>
+              <div class="council-card__body">
+                <h4 class="council-card__name">Дгебуадзе<br>Юрий Юлианович</h4>
+                <p class="council-card__desc">доктор биологических наук, профессор, заведующий кафедрой медико-биологических основ физической культуры и оздоровительных технологий Института физической культуры, спорта и туризма СФУ</p>
+              </div>
+            </article>
+
+            <article class="council-card" data-reveal="up" style="--delay: 220ms">
+              <div class="council-card__visual">
+                <div class="council-card__plate" aria-hidden="true"></div>
+                <div class="council-card__avatar" aria-label="Ваганов Евгений Александрович">
+                  <span>ВЕ</span>
+                </div>
+              </div>
+              <div class="council-card__body">
+                <h4 class="council-card__name">Ваганов<br>Евгений Александрович</h4>
+                <p class="council-card__desc">доктор биологических наук, профессор, академик РАН, научный руководитель СФУ</p>
+              </div>
+            </article>
+          </div>
+
+          <!-- Quote: Евгений Ваганов -->
+          <blockquote class="quote-block quote-block--council" data-reveal="up">
+            <img src="assets/svg/quote-mark.svg" alt="" class="quote-block__mark quote-block__mark--open" width="54" height="42" />
+            <div class="quote-block__text">
+              <p><span class="text-accent">«Экологизация»</span> — термин, который относится в первую очередь к мировоззрению и сознанию. Но экологизация сознания, безусловно, шире появления обязательного курса по экологии в высшей школе. Это часть общей культуры человека, осознание того, что, несмотря на огромные территории, которыми располагает человечество, наш мир ограничен. Это озабоченность сохранением баланса — как развивать индустрию, сохраняя ресурсы.</p>
+            </div>
+            <div class="quote-block__footer">
+              <div class="quote-author">
+                <div class="quote-author__avatar quote-author__avatar--initials" aria-label="Евгений Ваганов">ЕВ</div>
+                <div>
+                  <cite class="quote-author__name">Евгений Ваганов</cite>
+                  <p class="quote-author__role">научный руководитель СФУ, член попечительского совета Фонда</p>
+                </div>
+              </div>
+              <img src="assets/svg/quote-mark.svg" alt="" class="quote-block__mark quote-block__mark--close" width="54" height="42" />
+            </div>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= ПЕРЕХОД 2 ======================= -->
+    <section class="transition-banner transition-banner--second" id="transition-2">
+      <div class="transition-banner__bg" data-parallax="0.18">
+        <img src="assets/images/hero-bg.png" alt="Сибирская природа" class="transition-banner__img--alt" />
+      </div>
+      <div class="container transition-banner__inner">
+        <div class="glass-card transition-banner__card" data-reveal="up">
+          <h2 class="transition-banner__title">Делаем проекты вместе</h2>
+          <p class="transition-banner__subtitle">
+            Мы индивидуально рассматриваем каждую заявку, чтобы определить актуальность и реализуемость.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= 09. СВЯЗАТЬСЯ С НАМИ ======================= -->
+    <section class="contact section" id="contact" data-section="09">
+      <div class="container">
+        <h2 class="section-title-xl" data-reveal="up">Связаться с нами</h2>
+
+        <div class="contact-layout">
+          <div class="contact-main" data-reveal="left">
+            <h3 class="section-subtitle-italic contact__subheading">
+              Заполните заявку и мы обязательно с вами свяжемся
+            </h3>
+
+            <form class="contact-form" id="contact-form" novalidate>
+              <div class="field-group">
+                <input type="text" id="field-name" name="name" class="field-input" placeholder=" " required />
+                <label for="field-name" class="field-label">Имя</label>
+                <span class="field-bar"></span>
+              </div>
+
+              <div class="field-group">
+                <input type="tel" id="field-phone" name="phone" class="field-input" placeholder=" " required />
+                <label for="field-phone" class="field-label">Телефон</label>
+                <span class="field-bar"></span>
+              </div>
+
+              <div class="field-group">
+                <input type="text" id="field-message" name="message" class="field-input" placeholder=" " required />
+                <label for="field-message" class="field-label">Сообщение</label>
+                <span class="field-bar"></span>
+              </div>
+
+              <div class="contact-form__footer">
+                <button type="submit" class="btn-dark btn-dark--sm">Отправить</button>
+                <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+              </div>
+            </form>
+
+            <div class="contact-details">
+              <h3 class="section-subtitle-italic contact__subheading">
+                Контакты для СМИ — Елена Коренева
+              </h3>
+
+              <a href="mailto:ecofond24@mail.ru" class="contact-link">
+                <span class="contact-link__icon" aria-hidden="true">
+                  <svg width="35" height="24" viewBox="0 0 35 24" fill="none">
+                    <rect x="1.2" y="1.2" width="32.6" height="21.6" rx="2.5" stroke="#40AF88" stroke-width="2" />
+                    <path d="M2 3L17.5 14L33 3" stroke="#40AF88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <span>ecofond24@mail.ru</span>
+              </a>
+
+              <a href="tel:+73912168108" class="contact-link">
+                <span class="contact-link__icon" aria-hidden="true">
+                  <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                    <path d="M9.5 4.5H13.2L15 9.8L12.1 11.7C13.6 14.9 16.1 17.4 19.3 18.9L21.2 16L26.5 17.8V21.5C26.5 23.2 25.1 24.5 23.4 24.5C13.4 24.1 6.9 17.6 6.5 7.6C6.5 5.9 7.8 4.5 9.5 4.5Z" stroke="#59ACE0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <span>+7 391-216-81-08</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Paper Plane, Envelope & Clouds Illustration -->
+          <div class="contact-art" data-reveal="right" aria-hidden="true">
+            <svg class="contact-art__svg" viewBox="0 0 420 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Cloud 1 -->
+              <g class="art-cloud art-cloud--1">
+                <path d="M225 46H315C315 38 308 33 300 34C296 24 282 21 273 28C268 18 250 18 245 30C234 30 225 37 225 46Z" stroke="#C8D6D0" stroke-width="1.4" stroke-linejoin="round" />
+              </g>
+              <!-- Cloud 2 -->
+              <g class="art-cloud art-cloud--2">
+                <path d="M20 76H104C104 68 97 64 90 65C86 56 73 53 65 60C59 50 43 51 39 62C28 62 20 68 20 76Z" stroke="#C8D6D0" stroke-width="1.4" stroke-linejoin="round" />
+              </g>
+              <!-- Cloud 3 -->
+              <g class="art-cloud art-cloud--3">
+                <path d="M292 152H392C392 144 385 139 377 140C372 130 357 127 348 134C342 124 323 125 318 136C305 136 292 143 292 152Z" stroke="#C8D6D0" stroke-width="1.4" stroke-linejoin="round" />
+              </g>
+              <!-- Dashed Flight Trail -->
+              <path class="art-trail" d="M26 248C68 214 114 188 148 196C174 202 174 230 144 228C118 226 118 192 154 166C184 144 218 128 242 114" stroke="#9AA9A3" stroke-width="1.5" stroke-dasharray="5 5" stroke-linecap="round" />
+              <!-- Paper Plane -->
+              <g class="art-plane">
+                <polygon points="222,94 306,70 258,120" fill="#40AF88" stroke="#353535" stroke-width="1.4" stroke-linejoin="round" />
+                <polygon points="258,120 306,70 248,108" fill="#2E8B6A" stroke="#353535" stroke-width="1.2" stroke-linejoin="round" />
+                <polygon points="248,108 258,120 245,127" fill="#8CC589" stroke="#353535" stroke-width="1.2" stroke-linejoin="round" />
+              </g>
+              <!-- Envelope -->
+              <g class="art-envelope">
+                <rect x="148" y="196" width="112" height="36" rx="3" fill="#FFFFFF" stroke="#B7C5BF" stroke-width="1.4" />
+                <path d="M150 198L204 218L258 198" stroke="#B7C5BF" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+              </g>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======================= ПОДВАЛ / FOOTER ======================= -->
+  <footer class="site-footer">
+    <div class="site-footer__glass">
+      <nav class="footer-nav container" aria-label="Навигация в подвале">
+        <a href="#top" class="footer-nav__link">наверх</a>
+        <a href="#projects" class="footer-nav__link">проекты</a>
+        <a href="#news" class="footer-nav__link">новости</a>
+        <a href="#about" class="footer-nav__link">о фонде</a>
+      </nav>
+    </div>
+
+    <div class="container site-footer__body">
+      <a href="#top" class="site-footer__logo" aria-label="Наверх">
+        <img src="assets/svg/logo-white.svg" alt="Экологический фонд СФУ" width="287" height="95" />
+      </a>
+      <p class="site-footer__copy">
+        © Экологический фонд Сибирского федерального университета создан для поддержки проектов, направленных на решение проблем в сфере экологии Красноярского края и Арктической зоны РФ.
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/projects-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
